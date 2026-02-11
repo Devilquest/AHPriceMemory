@@ -1,0 +1,11 @@
+## Interface: 11200
+## Title: AH Price Memory
+## Author: Devilquest
+## Version: 1.0.0
+## Notes: Auto-fills auction prices with your last used values per item and stack size.
+## SavedVariables: AHPriceMemory_Data
+## SavedVariablesPerCharacter: AHPriceMemory_CharData
+
+AHPriceMemory_Constants.lua
+AHPriceMemory_UI.lua
+AHPriceMemory.lua
